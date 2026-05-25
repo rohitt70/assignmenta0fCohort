@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body,
+html {
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+.main {
+  display: flex;
+  justify-content: end;
+  text-align: center;
+  margin: 20px auto;
+  height: 90%;
+  width: 90%;
+  background-color: #fec60c;
+  position: relative;
+  border-radius: 10px;
+}
+
+.box2 {
+  height: 100%;
+  width: 40%;
+  border-radius: 10px;
+  position: absolute;
+  right: 0;
+
+  background-color: #fbe8b5;
+}
+.main img {
+  position: absolute;
+  z-index: 1;
+  width: auto;
+  height: 80%;
+  top: 57px;
+  right: 14%;
+}
+.main .logo img {
+  width: 50px;
+  height: 36px;
+  position: absolute;
+  top: 4px;
+  object-fit: cover;
+  right: 90%;
+}
+.logo {
+  width: 50px;
+  height: 50px;
+}
+
+.main span {
+  position: relative;
+  z-index: 2;
+  color: #111;
+}
+
+.main h1 {
+  position: relative;
+  z-index: 2;
+  text-align: left;
+  left: -28%;
+  color: #111;
+}
+
+.main h1:nth-child(5) {
+  font-size: 14px;
+  letter-spacing: 5px;
+  margin-top: 140px;
+}
+
+.main h1:nth-child(6) {
+  font-size: 80px;
+  font-weight: 700;
+  margin-top: 180px;
+  left: -70%;
+}
+
+.main p {
+  position: absolute;
+  z-index: 2;
+  width: 230px;
+  left: 60px;
+  top: 300px;
+  text-align: left;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.menu {
+  position: absolute;
+  z-index: 2;
+  right: 30px;
+  top: 20px;
+  font-size: 35px;
+}
+
+.dots {
+  position: absolute;
+  z-index: 2;
+  right: 20px;
+  top: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.dots span {
+  width: 8px;
+  height: 8px;
+  background: #fec60c;
+  border-radius: 50%;
+}
